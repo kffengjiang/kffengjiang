@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 110" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Kaifeng Fengjiang Agriculture And Forestry Technology Co</title>
+  <desc id="logoDesc">Corporate logo with leaf and field mark</desc>
+  <defs>
+    <linearGradient id="fgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ce2f2f"/>
+      <stop offset="100%" stop-color="#f28d35"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(10,10)">
+    <path d="M44 8C27 21 20 43 24 64c19-9 33-25 40-46C59 12 52 9 44 8z" fill="url(#fgGrad)"/>
+    <path d="M18 76h64l-8 16H10z" fill="#212121"/>
+    <path d="M20 74c12-14 24-21 38-25-4 11-15 19-30 25z" fill="#3d7a3e"/>
+  </g>
+  <text x="95" y="48" font-family="Oswald, Arial, sans-serif" font-size="30" font-weight="700" fill="#111111">KAIFENG FENGJIANG</text>
+  <text x="95" y="76" font-family="Manrope, Arial, sans-serif" font-size="14" letter-spacing="1" fill="#3a3a3a">AGRICULTURE AND FORESTRY TECHNOLOGY CO</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Machinery and tools icon">
+  <rect x="7" y="7" width="66" height="66" rx="12" fill="#f4ece4" stroke="#ce2f2f" stroke-width="4"/>
+  <circle cx="28" cy="51" r="9" fill="none" stroke="#212121" stroke-width="4"/>
+  <circle cx="52" cy="51" r="12" fill="none" stroke="#212121" stroke-width="4"/>
+  <path d="M17 49V37h20l7 8h15v6" fill="none" stroke="#ce2f2f" stroke-width="4" stroke-linejoin="round"/>
+</svg>
